@@ -1,0 +1,33 @@
+Change Component Comment : Designator=C6 Old Comment=C0805 New Comment=2u2
+Change Component Comment : Designator=C11 Old Comment=C0805 New Comment=2u2
+Change Component Comment : Designator=C12 Old Comment=C0805 New Comment=20pF
+Change Component Comment : Designator=C13 Old Comment=C0805 New Comment=20pF
+Change Component Comment : Designator=C14 Old Comment=C0805 New Comment=22uF
+Change Component Comment : Designator=C15 Old Comment=C0805 New Comment=22uF
+Change Component Comment : Designator=C7 Old Comment=C0805 New Comment=30pF
+Change Component Comment : Designator=C8 Old Comment=C0805 New Comment=30pF
+Change Component Comment : Designator=C1 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C2 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C3 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C4 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C5 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C9 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=C10 Old Comment=C0805 New Comment=100nF
+Change Component Comment : Designator=R1 Old Comment=R0805 New Comment=0R
+Change Component Comment : Designator=R4 Old Comment=R0805 New Comment=1K
+Change Component Comment : Designator=R5 Old Comment=R0805 New Comment=1K
+Change Component Comment : Designator=R16 Old Comment=R0805 New Comment=1K
+Change Component Comment : Designator=R2 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R3 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R6 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R7 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R8 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R9 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R10 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R11 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R12 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R13 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R14 Old Comment=R0805 New Comment=10K
+Change Component Comment : Designator=R15 Old Comment=R0805 New Comment=10K
+Change Net Name : Old Net Name=ENC GND New Net Name=GND
+Added Rule: Name=Schematic Supply Nets

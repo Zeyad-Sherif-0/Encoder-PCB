@@ -1,0 +1,12 @@
+Removed Pin From Net: NetName=GND Pin=J5-2
+Removed Pin From Net: NetName=MCU ENC2 Pin=J5-3
+Removed Pin From Net: NetName=MCU ENC3 Pin=J5-4
+Removed Pin From Net: NetName=MCU ENC5 Pin=J5-6
+Removed Pin From Net: NetName=MCU ENC6 Pin=J5-7
+Removed Pin From Net: NetName=MCU ENC7 Pin=J5-8
+Added Pin To Net: NetName=MCU ENC7 Pin=J5-2
+Added Pin To Net: NetName=MCU ENC6 Pin=J5-3
+Added Pin To Net: NetName=MCU ENC5 Pin=J5-4
+Added Pin To Net: NetName=MCU ENC3 Pin=J5-6
+Added Pin To Net: NetName=MCU ENC2 Pin=J5-7
+Added Pin To Net: NetName=GND Pin=J5-8

@@ -1,0 +1,26 @@
+Removed Pin From Net: NetName=MCU ENC0 Pin=J6-1
+Removed Pin From Net: NetName=MCU ENC1 Pin=J6-2
+Removed Pin From Net: NetName=MCU ENC9 Pin=J6-3
+Removed Pin From Net: NetName=+5V Pin=J6-4
+Removed Pin From Net: NetName=+5V DAT Pin=J6-5
+Removed Pin From Net: NetName=GND Pin=J6-6
+Removed Pin From Net: NetName=CAN_P Pin=J6-7
+Removed Pin From Net: NetName=CAN_N Pin=J6-8
+Added Component: Designator=D4(DIO_PESD1LIN)
+Add component (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/PESD1LIN/Nexperia/view-part/?ref=eda"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MF"; Value = "Nexperia USA"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "MP"; Value = "PESD1LIN"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Package"; Value = "SOD-323 Vishay Semiconductor Diodes Division"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/PESD1LIN/Nexperia/view-part/?ref=snap"; VariantName = "[No Variations]"
+Add component (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Added Pin To Net: NetName=GND Pin=D4-1
+Added Pin To Net: NetName=+5V DAT Pin=D4-2
+Added Pin To Net: NetName=CAN_P Pin=J6-1
+Added Pin To Net: NetName=CAN_N Pin=J6-2
+Added Pin To Net: NetName=+5V DAT Pin=J6-3
+Added Pin To Net: NetName=GND Pin=J6-4
+Added Pin To Net: NetName=+5V Pin=J6-5
+Added Pin To Net: NetName=MCU ENC9 Pin=J6-6
+Added Pin To Net: NetName=MCU ENC1 Pin=J6-7
+Added Pin To Net: NetName=MCU ENC0 Pin=J6-8
+Added Member To Class: ClassName=ENC_Sch Member=Component D4 5V-TVS

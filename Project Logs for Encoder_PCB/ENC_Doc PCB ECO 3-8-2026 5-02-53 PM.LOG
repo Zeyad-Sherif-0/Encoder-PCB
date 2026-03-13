@@ -1,0 +1,19 @@
+Removed Pin From Net: NetName=+3V3 Pin=U2-4
+Change Component Footprint: Designator=J5 Old Footprint=JST_S8B-XH-A-1 New Footprint=JST_SM08B-GHS-TB
+Change Component Footprint: Designator=J6 Old Footprint=JST_S8B-XH-A-1 New Footprint=JST_SM08B-GHS-TB
+Change Component Comment : Designator=J5 Old Comment=S8B-XH-A-1 New Comment=SM08B-GHS-TB
+Change Component Comment : Designator=J6 Old Comment=S8B-XH-A-1 New Comment=SM08B-GHS-TB
+Change component parameters: Designator = "J5" ("J5"); Footprint = "JST_S8B-XH-A-1"; UniqueID = "\ACPBEISB" ("\ACPBEISB")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SM08B-GHS-TB/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "SM08B-GHS-TB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SM08B-GHS-TB/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
+Change component parameters: Designator = "J6" ("J6"); Footprint = "JST_S8B-XH-A-1"; UniqueID = "\FJYAGFWA" ("\FJYAGFWA")
+Change component parameters (AddParameter): Name = "Check_prices"; Value = "https://www.snapeda.com/parts/SM08B-GHS-TB/JST/view-part/?ref=eda"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MF"; Value = "JST"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "MP"; Value = "SM08B-GHS-TB"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Package"; Value = "Package"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "SnapEDA_Link"; Value = "https://www.snapeda.com/parts/SM08B-GHS-TB/JST/view-part/?ref=snap"; VariantName = "[No Variations]"
+Change component parameters (AddParameter): Name = "Value"; Value = ""; VariantName = "[No Variations]"
