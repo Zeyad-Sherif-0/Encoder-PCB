@@ -1,7 +1,7 @@
 Protel Design System Design Rule Check
 PCB File : D:\Racing team\DAT tasks\Task 3 encoder\Encoder PCB\Encoder_PCB\ENC_Doc.PcbDoc
-Date     : 3/13/2026
-Time     : 3:22:48 PM
+Date     : 3/18/2026
+Time     : 2:17:11 PM
 
 Processing Rule : Clearance Constraint (Gap=0.5mm) (InPolygon),(InNet('+3V3') OR InNet('+5V'))
 Rule Violations :0
@@ -49,7 +49,24 @@ Processing Rule : Silk to Silk (Clearance=0.1mm) (All),(All)
 Rule Violations :0
 
 Processing Rule : Net Antennae (Tolerance=0mm) (All)
-Rule Violations :0
+   Violation between Net Antennae: Via (41.279mm,9.676mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (42.133mm,9.676mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (42.987mm,9.676mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (43.841mm,9.676mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (44.655mm,9.935mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (45.259mm,10.538mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (45.863mm,11.142mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (46.467mm,11.746mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (46.968mm,18.864mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.071mm,12.35mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.497mm,18.193mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.529mm,13.071mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.541mm,13.924mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.541mm,14.778mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.541mm,15.632mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.541mm,16.486mm) from Top Layer to Bottom Layer 
+   Violation between Net Antennae: Via (47.541mm,17.34mm) from Top Layer to Bottom Layer 
+Rule Violations :17
 
 Processing Rule : Board Clearance Constraint (Gap=0mm) (All)
 Rule Violations :0
@@ -58,6 +75,6 @@ Processing Rule : Height Constraint (Min=0mm) (Max=100mm) (Prefered=12.7mm) (All
 Rule Violations :0
 
 
-Violations Detected : 0
+Violations Detected : 17
 Waived Violations : 0
 Time Elapsed        : 00:00:00
